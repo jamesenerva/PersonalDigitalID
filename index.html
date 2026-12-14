@@ -19,18 +19,14 @@
     </header>
 
     <section class="profile">
-        <div class="avatar">ME</div>
+        <div class="avatar" id="profile-avatar">ME</div>
 
-        <h1>YOUR NAME</h1>
+        <h1 id="profile-name">Loading...</h1>
 
-        <p class="subtitle">
-            PERSONAL DIGITAL IDENTITY
-        </p>
+        <p class="subtitle">PERSONAL DIGITAL IDENTITY</p>
 
-        <p class="description">
+        <p class="description" id="profile-description">
             Welcome to my digital space.
-            Connect with me through my social media,
-            gaming accounts and other platforms.
         </p>
     </section>
 
@@ -54,14 +50,20 @@
         <div class="links" id="contact-links"></div>
     </section>
 
+    <section class="section" id="gallery-section" hidden>
+        <h2>PHOTO GALLERY</h2>
+        <div class="gallery" id="profile-gallery"></div>
+    </section>
+
     <footer>
         <p>MY DIGITAL ID · 2026</p>
         <p>ONE ID. ALL CONNECTIONS.</p>
+        <p><a href="admin.html">ADMIN LOGIN</a></p>
     </footer>
 
 </main>
 
-<script src="js/app.js"></script>
+<script type="module" src="js/app.js"></script>
 
 </body>
 </html>

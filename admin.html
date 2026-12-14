@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>PersonalDigitalID Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="container">
+    <header class="header">
+        <span class="logo">DIGITAL ID</span>
+        <span class="status">ADMIN PANEL</span>
+    </header>
+
+    <section class="section">
+        <h2>ADMIN LOGIN</h2>
+
+        <form id="login-form">
+            <input id="login-email" type="email"
+                placeholder="Admin email" required>
+
+            <input id="login-password" type="password"
+                placeholder="Password" required>
+
+            <button class="link" type="submit">LOGIN</button>
+        </form>
+
+        <p id="login-message"></p>
+    </section>
+
+    <section class="section" id="dashboard" hidden>
+        <h2>EDIT PROFILE</h2>
+
+        <form id="profile-form">
+            <input id="name" placeholder="Full name" required>
+
+            <textarea id="description"
+                placeholder="Profile description"></textarea>
+
+            <input id="email" type="email"
+                placeholder="Public contact email (optional)">
+
+            <input id="phone" type="tel"
+                placeholder="Public phone (optional)">
+
+            <h2>SOCIAL / GAMING / OTHER ACCOUNTS</h2>
+
+            <textarea id="accounts" rows="8"
+                placeholder="One account per line:
+social|Facebook|https://...
+gaming|Roblox|https://...
+other|Website|https://..."></textarea>
+
+            <button class="link" type="submit">SAVE PROFILE</button>
+        </form>
+
+        <p id="save-message"></p>
+
+        <button class="link" id="logout-button" type="button">
+            LOG OUT
+        </button>
+    </section>
+</main>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>
